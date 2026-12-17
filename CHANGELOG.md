@@ -10,6 +10,27 @@ As datas das versões publicadas usam o formato mensal `YYYY-MM`.
 
 ### Adicionado
 
+- `AGENTS.md`: regra de limite de 1024 caracteres no campo `description` de skills
+  (`skills/*/SKILL.md`) e de agentes (`agents/*.agent.md` e `agents/*.json`), com
+  orientação para priorizar as frases de acionamento ao resumir.
+
+### Modificado
+
+- Descrições encurtadas para respeitar o limite de 1024 caracteres do Kiro, sem
+  perder as frases de acionamento: `mario` (1.3.1), `gct-new-browse` (1.1.1),
+  `advpl-tlpp-performance-analysis` (1.1.1) e `gct-pr-text` (1.0.1).
+- Skill `mario` (1.3.0) e agente MARIO (`mario.agent.md` e `mario.json`): a
+  verificação de branch deixa de exigir o nome `mario/{ISSUE}` e passa a aceitar
+  qualquer nome de branch que contenha o código da issue, independentemente de
+  prefixo. Quando o nome não contém o código da issue, o usuário é notificado e
+  precisa aprovar explicitamente para o fluxo prosseguir. O estado da árvore (limpa
+  ou suja) deixa de influenciar essa verificação. Reforçado que a skill não cria
+  branch, não faz stash, descarte nem commit.
+
+## [1.0.0] - 2026-10
+
+### Adicionado
+
 - `CHANGELOG.md` na raiz do repositório, para registrar o histórico de mudanças.
 - `AGENTS.md` com as instruções de agente deste repositório: escopo (repositório de
   skills, sem código de produto), idioma, estrutura, convenções de autoria de skills,
@@ -47,11 +68,23 @@ As datas das versões publicadas usam o formato mensal `YYYY-MM`.
   amigável). Reference nova `references/flow-support.md`. As skills de bug não são
   bloqueantes neste fluxo, e o MARIO nunca publica a resposta no JIRA nem por
   e-mail.
+- Skill `gct-new-browse` (1.1.0) — implementa ou faz code review minucioso da
+  ativação do novo browse Smart X em rotinas legadas que usam a função `mBrowse` ou a
+  classe `FWMBrowse`. A implementação não prossegue sem a rotina informada; o code
+  review compara, por padrão, a branch atual com a branch principal do git e avalia
+  regras comuns (NB) e específicas de cada tipo (MB para `mBrowse`, FB para
+  `FWMBrowse`). References `references/mbrowse-smartx.md` e
+  `references/fwmbrowse-smartx.md`, com as transcrições das páginas do TDN "mBrowse -
+  Abertura do browse utilizando Smart X" e "FWMBrowse - Abertura do browse utilizando
+  Smart X" (versão de 25/08/2026); a segunda resume o que é igual e o que difere
+  entre os dois tipos.
 
 ### Modificado
 
 - `README.md`: catálogo de skills e árvore de estrutura atualizados para incluir
   `advpl-tlpp-performance-analysis` e `gct-pr-text`.
+- `README.md`: catálogo de skills, árvore de estrutura e exemplos de acionamento
+  atualizados para incluir `gct-new-browse`.
 - `README.md`: seção de agentes, skill `mario` no catálogo, pasta `agents/` na árvore
   de estrutura e instruções de instalação do agente.
 - Skill `gct-pr-text` (1.1.0): a gravação do texto do PR em arquivo, quando pedida
