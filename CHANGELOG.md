@@ -9,6 +9,8 @@ As datas das versões publicadas usam o formato mensal `YYYY-MM`.
 ## [Não publicado]
 
 ### Adicionado
+- Pasta `ai-resources/gr/` para os recursos de IA de Gestão de Receitas (ainda sem
+  skills ou agentes).
 - `AGENTS.md`: seção "Harmonia com as skills do repositório engpro-ia", indicando
   que skills e agentes daqui devem funcionar em harmonia com as skills de
   `engpro-ia/agent-skills`.
@@ -18,6 +20,10 @@ As datas das versões publicadas usam o formato mensal `YYYY-MM`.
   orientação para priorizar as frases de acionamento ao resumir.
 
 ### Modificado
+- Recursos de IA separados por domínio: skills e agentes existentes passaram de
+  `ai-resources/skills` e `ai-resources/agents` para `ai-resources/protheus/skills` e
+  `ai-resources/protheus/agents`. `README.md` (tabelas, estrutura e instruções de
+  instalação) e `AGENTS.md` (estrutura e convenções) atualizados.
 - `AGENTS.md`: a seção "Git e segurança" passa a exigir commit ao concluir um
   conjunto de alterações; tags, releases e publicações continuam exigindo pedido
   explícito.
