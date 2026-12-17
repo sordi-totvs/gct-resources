@@ -24,13 +24,15 @@ forma original.
 
 ```
 ai-resources/
-├── skills/<nome-da-skill>/
-│   ├── SKILL.md          # obrigatório — frontmatter + corpo da skill
-│   ├── references/*.md   # opcional — conteúdo carregado sob demanda
-│   └── scripts/*         # opcional — scripts determinísticos de apoio
-└── agents/
-    ├── <nome>.agent.md   # frontmatter YAML + corpo em Markdown
-    └── <nome>.json       # formato JSON equivalente do agente
+├── gr-protheus/          # recursos de desenvolvimento e manutenção Protheus
+│   ├── skills/<nome-da-skill>/
+│   │   ├── SKILL.md          # obrigatório — frontmatter + corpo da skill
+│   │   ├── references/*.md   # opcional — conteúdo carregado sob demanda
+│   │   └── scripts/*         # opcional — scripts determinísticos de apoio
+│   └── agents/
+│       ├── <nome>.agent.md   # frontmatter YAML + corpo em Markdown
+│       └── <nome>.json       # formato JSON equivalente do agente
+└── gr/                   # recursos de Gestão de Receitas (mesma estrutura de skills/ e agents/)
 docs/                 # diagramas e material de apoio
 .specs/dex/           # uso exclusivo das skills dex-spec-manage / dex-spec-plan
 .dex/sync.json        # fontes de skills sincronizadas pela extensão Dex
@@ -41,6 +43,9 @@ instalados localmente pela extensão Dex e nunca devem ser versionados aqui.
 
 Não leia nem escreva em `.specs/dex/` fora das skills `dex-spec-manage` e
 `dex-spec-plan`, conforme `.specs/dex/readme.md`.
+
+Os recursos de IA são separados por domínio dentro de `ai-resources/`: `gr-protheus/` e `gr/`.
+Ao criar uma skill ou agente, coloque-o na pasta do domínio correspondente (`ai-resources/<domínio>/skills/` ou `ai-resources/<domínio>/agents/`); os caminhos `skills/*` e `agents/*` citados abaixo são relativos a essa pasta.
 
 ## Convenções de autoria de skills
 
@@ -69,6 +74,14 @@ Não leia nem escreva em `.specs/dex/` fora das skills `dex-spec-manage` e
   de descrever a transformação em prosa para o agente executar à mão.
 - Ao alterar o comportamento de uma skill, atualize a `version` no `metadata` e
   registre a mudança no `CHANGELOG.md`.
+
+## Harmonia com as skills do repositório engpro-ia
+
+As skills e os agentes deste repositório devem trabalhar em harmonia com as skills
+do repositório <https://code.engpro.totvs.com.br/engpro-ia/agent-skills>. Ao criar
+ou alterar uma skill ou agente, verifique se já existe skill equivalente lá, evite
+duplicar ou contradizer seu comportamento e prefira declará-la em `depends-on`
+(ou delegar a ela) em vez de reimplementá-la.
 
 ## Precisão do conteúdo
 
@@ -120,5 +133,6 @@ usadas somente quando aplicáveis.
 ## Git e segurança
 
 - Preserve conteúdo existente: complemente, não sobrescreva.
-- Não crie commits, tags, releases ou publicações sem pedido explícito do usuário.
+- Ao concluir um conjunto de alterações, faça o commit (mensagem em português, conforme a seção Idioma), sem esperar novo pedido.
+- Não crie tags, releases ou publicações sem pedido explícito do usuário.
 - Nunca faça push direto em `main`.

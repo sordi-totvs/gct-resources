@@ -9,12 +9,26 @@ As datas das versões publicadas usam o formato mensal `YYYY-MM`.
 ## [Não publicado]
 
 ### Adicionado
+- Skill `gr-dt` (`ai-resources/gr/skills/gr-dt`): cria o Documento Técnico no TDN para produtos que não são Protheus, lendo os links de PR do Azure DevOps nos comentários da issue em vez de changesets do TFS. Baseada em `tdn-technical-doc-writer`.
+- Pasta `ai-resources/gr/` para os recursos de IA de Gestão de Receitas (ainda sem
+  skills ou agentes).
+- `AGENTS.md`: seção "Harmonia com as skills do repositório engpro-ia", indicando
+  que skills e agentes daqui devem funcionar em harmonia com as skills de
+  `engpro-ia/agent-skills`.
 
 - `AGENTS.md`: regra de limite de 1024 caracteres no campo `description` de skills
   (`skills/*/SKILL.md`) e de agentes (`agents/*.agent.md` e `agents/*.json`), com
   orientação para priorizar as frases de acionamento ao resumir.
 
 ### Modificado
+- `gr-dt` 1.1.0: sem arquivo com os dados do TDN, passa a ler `gr/dt.instructions.md` do repositório `grr/instructions`; informa o usuário se não tiver acesso.
+- Recursos de IA separados por domínio: skills e agentes existentes passaram de
+  `ai-resources/skills` e `ai-resources/agents` para `ai-resources/gr-protheus/skills` e
+  `ai-resources/gr-protheus/agents`. `README.md` (tabelas, estrutura e instruções de
+  instalação) e `AGENTS.md` (estrutura e convenções) atualizados.
+- `AGENTS.md`: a seção "Git e segurança" passa a exigir commit ao concluir um
+  conjunto de alterações; tags, releases e publicações continuam exigindo pedido
+  explícito.
 
 - Descrições encurtadas para respeitar o limite de 1024 caracteres do Kiro, sem
   perder as frases de acionamento: `mario` (1.3.1), `gct-new-browse` (1.1.1),
@@ -30,6 +44,7 @@ As datas das versões publicadas usam o formato mensal `YYYY-MM`.
 ## [1.0.0] - 2026-10
 
 ### Adicionado
+- Skill `gr-dt` (`ai-resources/gr/skills/gr-dt`): cria o Documento Técnico no TDN para produtos que não são Protheus, lendo os links de PR do Azure DevOps nos comentários da issue em vez de changesets do TFS. Baseada em `tdn-technical-doc-writer`.
 
 - `CHANGELOG.md` na raiz do repositório, para registrar o histórico de mudanças.
 - `AGENTS.md` com as instruções de agente deste repositório: escopo (repositório de
