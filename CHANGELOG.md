@@ -9,6 +9,7 @@ As datas das versões publicadas usam o formato mensal `YYYY-MM`.
 ## [Não publicado]
 
 ### Adicionado
+- Skill `gr-dt` (`ai-resources/gr/skills/gr-dt`): cria o Documento Técnico no TDN para produtos que não são Protheus, lendo os links de PR do Azure DevOps nos comentários da issue em vez de changesets do TFS. Baseada em `tdn-technical-doc-writer`.
 - Pasta `ai-resources/gr/` para os recursos de IA de Gestão de Receitas (ainda sem
   skills ou agentes).
 - `AGENTS.md`: seção "Harmonia com as skills do repositório engpro-ia", indicando
@@ -42,6 +43,7 @@ As datas das versões publicadas usam o formato mensal `YYYY-MM`.
 ## [1.0.0] - 2026-10
 
 ### Adicionado
+- Skill `gr-dt` (`ai-resources/gr/skills/gr-dt`): cria o Documento Técnico no TDN para produtos que não são Protheus, lendo os links de PR do Azure DevOps nos comentários da issue em vez de changesets do TFS. Baseada em `tdn-technical-doc-writer`.
 
 - `CHANGELOG.md` na raiz do repositório, para registrar o histórico de mudanças.
 - `AGENTS.md` com as instruções de agente deste repositório: escopo (repositório de

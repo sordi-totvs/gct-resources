@@ -9,7 +9,7 @@ Os recursos de IA ficam em `ai-resources/` e são separados por domínio:
 | Pasta | Conteúdo |
 |---|---|
 | `ai-resources/gr-protheus/` | Skills e agentes para desenvolvimento e manutenção Protheus (AdvPL/TLPP). |
-| `ai-resources/gr/` | Recursos de IA de Gestão de Receitas (GR). Ainda sem recursos publicados. |
+| `ai-resources/gr/` | Recursos de IA de Gestão de Receitas (GR). Contém a skill `gr-dt`. |
 
 ## Skills (Protheus)
 | Skill | Descrição |
@@ -21,6 +21,12 @@ Os recursos de IA ficam em `ai-resources/` e são separados por domínio:
 | [gct-new-browse](ai-resources/gr-protheus/skills/gct-new-browse/SKILL.md) | Implementa ou revisa minuciosamente a ativação do novo browse Smart X em rotinas legadas com `mBrowse` (`hasSmartX`/`SetSmartX`) ou `FWMBrowse` (`hasSmartX`/`oBrowse:SetSmartX`), incluindo legendas, filtros e `MenuDef`. A implementação exige a rotina informada; o code review compara, por padrão, a branch atual com a branch principal. |
 | [advpl-tlpp-performance-analysis](ai-resources/gr-protheus/skills/advpl-tlpp-performance-analysis/SKILL.md) | Análise comparativa de performance entre relatório legado (AdvPL/TLPP) e Smart View / TReports, a partir de LogProfiler e do plano de execução da query do objeto de negócio. |
 
+## Skills (Gestão de Receitas)
+
+| Skill | Descrição |
+|---|---|
+| [gr-dt](ai-resources/gr/skills/gr-dt/SKILL.md) | Cria o Documento Técnico (DT) no TDN para produtos que não são Protheus, a partir da issue do Jira e dos Pull Requests do Azure DevOps citados nos comentários. Variante de `tdn-technical-doc-writer`; o autor é o Desenvolvedor da issue. |
+
 ## Agentes (Protheus)
 | Agente | Descrição |
 |---|---|
@@ -30,7 +36,8 @@ Os recursos de IA ficam em `ai-resources/` e são separados por domínio:
 
 ```
 ai-resources/
-├── gr/                      # recursos de GR (ainda vazio)
+├── gr/                      # recursos de GR
+│   └── skills/gr-dt/        # SKILL.md
 └── gr-protheus/
     ├── agents/
     │   ├── mario.agent.md
