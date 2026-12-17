@@ -21,8 +21,8 @@ As datas das versões publicadas usam o formato mensal `YYYY-MM`.
 
 ### Modificado
 - Recursos de IA separados por domínio: skills e agentes existentes passaram de
-  `ai-resources/skills` e `ai-resources/agents` para `ai-resources/protheus/skills` e
-  `ai-resources/protheus/agents`. `README.md` (tabelas, estrutura e instruções de
+  `ai-resources/skills` e `ai-resources/agents` para `ai-resources/gr-protheus/skills` e
+  `ai-resources/gr-protheus/agents`. `README.md` (tabelas, estrutura e instruções de
   instalação) e `AGENTS.md` (estrutura e convenções) atualizados.
 - `AGENTS.md`: a seção "Git e segurança" passa a exigir commit ao concluir um
   conjunto de alterações; tags, releases e publicações continuam exigindo pedido

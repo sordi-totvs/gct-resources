@@ -24,7 +24,7 @@ forma original.
 
 ```
 ai-resources/
-├── protheus/             # recursos de desenvolvimento e manutenção Protheus
+├── gr-protheus/          # recursos de desenvolvimento e manutenção Protheus
 │   ├── skills/<nome-da-skill>/
 │   │   ├── SKILL.md          # obrigatório — frontmatter + corpo da skill
 │   │   ├── references/*.md   # opcional — conteúdo carregado sob demanda
@@ -44,7 +44,7 @@ instalados localmente pela extensão Dex e nunca devem ser versionados aqui.
 Não leia nem escreva em `.specs/dex/` fora das skills `dex-spec-manage` e
 `dex-spec-plan`, conforme `.specs/dex/readme.md`.
 
-Os recursos de IA são separados por domínio dentro de `ai-resources/`: `protheus/` e `gr/`.
+Os recursos de IA são separados por domínio dentro de `ai-resources/`: `gr-protheus/` e `gr/`.
 Ao criar uma skill ou agente, coloque-o na pasta do domínio correspondente (`ai-resources/<domínio>/skills/` ou `ai-resources/<domínio>/agents/`); os caminhos `skills/*` e `agents/*` citados abaixo são relativos a essa pasta.
 
 ## Convenções de autoria de skills

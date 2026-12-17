@@ -8,30 +8,30 @@ Os recursos de IA ficam em `ai-resources/` e são separados por domínio:
 
 | Pasta | Conteúdo |
 |---|---|
-| `ai-resources/protheus/` | Skills e agentes para desenvolvimento e manutenção Protheus (AdvPL/TLPP). |
+| `ai-resources/gr-protheus/` | Skills e agentes para desenvolvimento e manutenção Protheus (AdvPL/TLPP). |
 | `ai-resources/gr/` | Recursos de IA de Gestão de Receitas (GR). Ainda sem recursos publicados. |
 
 ## Skills (Protheus)
 | Skill | Descrição |
 |---|---|
-| [mario](ai-resources/protheus/skills/mario/SKILL.md) | Resolve uma issue do Protheus por execução, de forma interativa e com gate humano por fase, em um de dois fluxos escolhidos pelo issuetype do JIRA: manutenção (bug) em 6 fases, ou apoio (`Apoio` / `Apoio - Cliente`) em 2 fases — entende o pedido (`support-request.md`) e produz um parecer com sugestão de resposta (`support-response.md`), sem alterar código. |
-| [gct-sdd](ai-resources/protheus/skills/gct-sdd/SKILL.md) | Orquestra em paralelo a documentação de múltiplas issues do JIRA — cria `bug-spec.md` e `rca.md` em branches isoladas, uma por issue, sem interação humana. |
-| [gct-tests](ai-resources/protheus/skills/gct-tests/SKILL.md) | Cria caso de teste de regressão (Kanoah / Adaptavist) e script AdvPR a partir de uma issue do módulo Gestão de Contratos (SIGAGCT). |
-| [gct-pr-text](ai-resources/protheus/skills/gct-pr-text/SKILL.md) | Redige o texto do Pull Request a partir das alterações da branch atual em relação à master, incluindo o resumo para check-in no TFS. |
-| [gct-new-browse](ai-resources/protheus/skills/gct-new-browse/SKILL.md) | Implementa ou revisa minuciosamente a ativação do novo browse Smart X em rotinas legadas com `mBrowse` (`hasSmartX`/`SetSmartX`) ou `FWMBrowse` (`hasSmartX`/`oBrowse:SetSmartX`), incluindo legendas, filtros e `MenuDef`. A implementação exige a rotina informada; o code review compara, por padrão, a branch atual com a branch principal. |
-| [advpl-tlpp-performance-analysis](ai-resources/protheus/skills/advpl-tlpp-performance-analysis/SKILL.md) | Análise comparativa de performance entre relatório legado (AdvPL/TLPP) e Smart View / TReports, a partir de LogProfiler e do plano de execução da query do objeto de negócio. |
+| [mario](ai-resources/gr-protheus/skills/mario/SKILL.md) | Resolve uma issue do Protheus por execução, de forma interativa e com gate humano por fase, em um de dois fluxos escolhidos pelo issuetype do JIRA: manutenção (bug) em 6 fases, ou apoio (`Apoio` / `Apoio - Cliente`) em 2 fases — entende o pedido (`support-request.md`) e produz um parecer com sugestão de resposta (`support-response.md`), sem alterar código. |
+| [gct-sdd](ai-resources/gr-protheus/skills/gct-sdd/SKILL.md) | Orquestra em paralelo a documentação de múltiplas issues do JIRA — cria `bug-spec.md` e `rca.md` em branches isoladas, uma por issue, sem interação humana. |
+| [gct-tests](ai-resources/gr-protheus/skills/gct-tests/SKILL.md) | Cria caso de teste de regressão (Kanoah / Adaptavist) e script AdvPR a partir de uma issue do módulo Gestão de Contratos (SIGAGCT). |
+| [gct-pr-text](ai-resources/gr-protheus/skills/gct-pr-text/SKILL.md) | Redige o texto do Pull Request a partir das alterações da branch atual em relação à master, incluindo o resumo para check-in no TFS. |
+| [gct-new-browse](ai-resources/gr-protheus/skills/gct-new-browse/SKILL.md) | Implementa ou revisa minuciosamente a ativação do novo browse Smart X em rotinas legadas com `mBrowse` (`hasSmartX`/`SetSmartX`) ou `FWMBrowse` (`hasSmartX`/`oBrowse:SetSmartX`), incluindo legendas, filtros e `MenuDef`. A implementação exige a rotina informada; o code review compara, por padrão, a branch atual com a branch principal. |
+| [advpl-tlpp-performance-analysis](ai-resources/gr-protheus/skills/advpl-tlpp-performance-analysis/SKILL.md) | Análise comparativa de performance entre relatório legado (AdvPL/TLPP) e Smart View / TReports, a partir de LogProfiler e do plano de execução da query do objeto de negócio. |
 
 ## Agentes (Protheus)
 | Agente | Descrição |
 |---|---|
-| [MARIO Agent](ai-resources/protheus/agents/mario.agent.md) | Identidade e mapa do MARIO: carrega a skill `mario` e conduz o fluxo de manutenção (6 fases) ou de apoio (2 fases) conforme o issuetype. Disponível em `mario.agent.md` e no formato JSON `mario.json`. |
+| [MARIO Agent](ai-resources/gr-protheus/agents/mario.agent.md) | Identidade e mapa do MARIO: carrega a skill `mario` e conduz o fluxo de manutenção (6 fases) ou de apoio (2 fases) conforme o issuetype. Disponível em `mario.agent.md` e no formato JSON `mario.json`. |
 
 ## Estrutura
 
 ```
 ai-resources/
 ├── gr/                      # recursos de GR (ainda vazio)
-└── protheus/
+└── gr-protheus/
     ├── agents/
     │   ├── mario.agent.md
     │   └── mario.json
@@ -93,13 +93,13 @@ A [extensão Dex](https://github.com/gdesordi/dex-ai) sincroniza skills de repos
 3. Preencha os campos solicitados:
    - **URL**: `https://github.com/sordi-totvs/gct-resources`
    - **Reference**: `main`
-   - **Folder**: `ai-resources/protheus/skills`
+   - **Folder**: `ai-resources/gr-protheus/skills`
 4. A extensão baixa e instala as skills automaticamente. Use o botão de sincronização a qualquer momento para atualizar.
 
 ### Manualmente
 
 1. Abra o repositório do módulo (ex.: `gestao-de-contratos`) no Kiro.
-2. Copie a pasta da skill desejada (de `ai-resources/protheus/skills/`) para `.kiro/skills/` do repositório alvo.
+2. Copie a pasta da skill desejada (de `ai-resources/gr-protheus/skills/`) para `.kiro/skills/` do repositório alvo.
 
 ### Acionando as skills
 
