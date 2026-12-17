@@ -21,6 +21,7 @@ As datas das versões publicadas usam o formato mensal `YYYY-MM`.
   orientação para priorizar as frases de acionamento ao resumir.
 
 ### Modificado
+- `gr-dt` 1.1.0: sem arquivo com os dados do TDN, passa a ler `gr/dt.instructions.md` do repositório `grr/instructions`; informa o usuário se não tiver acesso.
 - Recursos de IA separados por domínio: skills e agentes existentes passaram de
   `ai-resources/skills` e `ai-resources/agents` para `ai-resources/gr-protheus/skills` e
   `ai-resources/gr-protheus/agents`. `README.md` (tabelas, estrutura e instruções de
