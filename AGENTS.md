@@ -70,6 +70,14 @@ Não leia nem escreva em `.specs/dex/` fora das skills `dex-spec-manage` e
 - Ao alterar o comportamento de uma skill, atualize a `version` no `metadata` e
   registre a mudança no `CHANGELOG.md`.
 
+## Harmonia com as skills do repositório engpro-ia
+
+As skills e os agentes deste repositório devem trabalhar em harmonia com as skills
+do repositório <https://code.engpro.totvs.com.br/engpro-ia/agent-skills>. Ao criar
+ou alterar uma skill ou agente, verifique se já existe skill equivalente lá, evite
+duplicar ou contradizer seu comportamento e prefira declará-la em `depends-on`
+(ou delegar a ela) em vez de reimplementá-la.
+
 ## Precisão do conteúdo
 
 Skills instruem agentes que agem sobre repositórios de produto, então conteúdo
@@ -120,5 +128,6 @@ usadas somente quando aplicáveis.
 ## Git e segurança
 
 - Preserve conteúdo existente: complemente, não sobrescreva.
-- Não crie commits, tags, releases ou publicações sem pedido explícito do usuário.
+- Ao concluir um conjunto de alterações, faça o commit (mensagem em português, conforme a seção Idioma), sem esperar novo pedido.
+- Não crie tags, releases ou publicações sem pedido explícito do usuário.
 - Nunca faça push direto em `main`.

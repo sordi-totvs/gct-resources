@@ -9,12 +9,18 @@ As datas das versões publicadas usam o formato mensal `YYYY-MM`.
 ## [Não publicado]
 
 ### Adicionado
+- `AGENTS.md`: seção "Harmonia com as skills do repositório engpro-ia", indicando
+  que skills e agentes daqui devem funcionar em harmonia com as skills de
+  `engpro-ia/agent-skills`.
 
 - `AGENTS.md`: regra de limite de 1024 caracteres no campo `description` de skills
   (`skills/*/SKILL.md`) e de agentes (`agents/*.agent.md` e `agents/*.json`), com
   orientação para priorizar as frases de acionamento ao resumir.
 
 ### Modificado
+- `AGENTS.md`: a seção "Git e segurança" passa a exigir commit ao concluir um
+  conjunto de alterações; tags, releases e publicações continuam exigindo pedido
+  explícito.
 
 - Descrições encurtadas para respeitar o limite de 1024 caracteres do Kiro, sem
   perder as frases de acionamento: `mario` (1.3.1), `gct-new-browse` (1.1.1),
